@@ -1,3 +1,7 @@
+# Can the elytra chestplate be uncrafted?
+
+No. This is not possible with the current Minecraft 1.21.7 recipe datapack configurations. This will likely be added if it becomes possible in the future.
+
 # How are enchantments combined?
 
 When crafting an elytra chestplate, the enchantments on the chestplate are retained while the enchantments on the elytra are ignored.
