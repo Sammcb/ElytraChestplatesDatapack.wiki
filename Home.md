@@ -2,7 +2,7 @@ Welcome to the ElytraChestplatesDatapack wiki!
 
 ## Installation
 
-Elytra Chestplates requires both a datapack and a resourcepack to function correctly. The datapack file is called `elytra-chestplates.zip` and the resourcepack file is called `ElytraChestplates.zip`. Refer to the following guides for installing both types of packs:
+Elytra Chestplates requires both a datapack and a resourcepack to function correctly. The datapack file is called `elytra-chestplates.zip` and the resourcepack file is called `ElytraChestplates.zip`. Both assets are included with each release. Refer to the following guides for installing both types of packs:
 
 - [Installing a datapack](https://minecraft.wiki/w/Tutorial:Installing_a_data_pack).
 - [Installing a resourcepack](https://minecraft.wiki/w/Tutorial:Loading_a_resource_pack).
